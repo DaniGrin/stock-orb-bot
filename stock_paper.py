@@ -99,13 +99,13 @@ def handle_bar(ts, o, h, l, c, prev_c, prev_ema, s, args, tkr):
     isEOD = etmin + args.tf_min >= close_m
     # manage open position
     if s["side"] == 1:
-        if l <= s["stop"]: _close(s, s["stop"], "stop", tkr, ts)
+        if l <= s["stop"]: _close(s, min(s["stop"], o), "stop", tkr, ts)     # never better than the open
         else:
             s["peak"] = max(s["peak"], (h - s["entry"]) / s["R"])
             lvl = math.floor(s["peak"] - args.activate) if s["peak"] >= args.activate else -1.0
             s["stop"] = s["entry"] + lvl * s["R"]
     elif s["side"] == -1:
-        if h >= s["stop"]: _close(s, s["stop"], "stop", tkr, ts)
+        if h >= s["stop"]: _close(s, max(s["stop"], o), "stop", tkr, ts)     # never better than the open
         else:
             s["peak"] = max(s["peak"], (s["entry"] - l) / s["R"])
             lvl = math.floor(s["peak"] - args.activate) if s["peak"] >= args.activate else -1.0
@@ -123,7 +123,7 @@ def handle_bar(ts, o, h, l, c, prev_c, prev_ema, s, args, tkr):
         if side:
             _open(s, side, px, orR, args.risk, tkr, ts)
             if (side == 1 and l <= s["stop"]) or (side == -1 and h >= s["stop"]):
-                _close(s, s["stop"], "stop", tkr, ts)
+                _close(s, min(s["stop"], o) if side == 1 else max(s["stop"], o), "stop", tkr, ts)
     if isEOD and s["side"] != 0:
         _close(s, c, "EOD", tkr, ts)
 

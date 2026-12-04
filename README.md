@@ -31,3 +31,6 @@ Two years of 1h bars, same signals and exits (SPY / QQQ / DIA):
 
 `baseline_2026-11-27.json` records each account at the moment of the fix. Accounts were not reset and history was
 not rewritten; measure the strategy only from that baseline.
+**2026-12-04: a stop never fills better than the bar's open**, for exits and for the stop check on the entry bar. Earlier today's entry fix covered entries only. Over two years of 1h bars this changes 0 to 4 exits per index and moves the result by 0.0 to 0.4 points.
+
+Trading rules are unchanged. Accounts were not reset and history was not rewritten: results recorded **before** 2026-12-04 carry this assumption, so judge the strategy on what follows.
