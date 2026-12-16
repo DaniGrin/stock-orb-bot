@@ -1,16 +1,16 @@
 {
   "equity": 10202.480784112871,
-  "session_date": "2026-12-15",
-  "orH": 486.8999938964844,
-  "orL": 481.45001220703125,
-  "traded": true,
+  "session_date": "2026-12-16",
+  "orH": 478.0,
+  "orL": 475.6099853515625,
+  "traded": false,
   "side": 0,
   "entry": 0.0,
   "R": 0.0,
   "peak": 0.0,
   "stop": 0.0,
   "qty": 0.0,
-  "last_bar_ts": 1797366600000,
+  "last_bar_ts": 1797453000000,
   "trades": 69,
   "wins": 33
 }
