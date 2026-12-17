@@ -490,3 +490,5 @@
 [2026-12-16 21:29:15]   2026-12-16 10:30 ET  ENTER SHORT @ 630.62  qty 18.3  stop 636.42
 [2026-12-16 21:29:15]   2026-12-16 13:30 ET  EXIT stop @ 636.42  PnL -110.73  equity 10501.13  (WR 37/67)
 [2026-12-17 01:53:14] === QQQ 1h ORB paper | equity $10,501.13 | activate 2.0R risk 1% ===
+[2026-12-17 18:10:59] === QQQ 1h ORB paper | equity $10,501.13 | activate 2.0R risk 1% ===
+[2026-12-17 18:10:59]   2026-12-17 10:30 ET  ENTER LONG @ 660.00  qty 10.7  stop 650.19

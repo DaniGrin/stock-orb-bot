@@ -488,3 +488,5 @@
 [2026-12-16 21:29:14]   2026-12-16 10:30 ET  ENTER SHORT @ 688.33  qty 23.9  stop 692.66
 [2026-12-16 21:29:14]   2026-12-16 11:30 ET  EXIT stop @ 692.66  PnL -109.88  equity 10220.98  (WR 36/66)
 [2026-12-17 01:53:13] === SPY 1h ORB paper | equity $10,220.98 | activate 2.0R risk 1% ===
+[2026-12-17 18:10:58] === SPY 1h ORB paper | equity $10,220.98 | activate 2.0R risk 1% ===
+[2026-12-17 18:10:59]   2026-12-17 10:30 ET  ENTER LONG @ 712.86  qty 12.8  stop 704.86
