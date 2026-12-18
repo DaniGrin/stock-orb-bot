@@ -498,3 +498,5 @@
 [2026-12-17 22:02:21] === DIA 1h ORB paper | equity $10,202.48 | activate 2.0R risk 1% ===
 [2026-12-17 22:02:21]   2026-12-17 13:30 ET  ENTER LONG @ 489.64  qty 21.5  stop 484.90
 [2026-12-17 22:02:21]   2026-12-17 15:30 ET  EXIT EOD @ 490.31  PnL +10.21  equity 10212.69  (WR 34/70)
+[2026-12-18 17:57:35] === DIA 1h ORB paper | equity $10,212.69 | activate 2.0R risk 1% ===
+[2026-12-18 17:57:35]   2026-12-18 10:30 ET  ENTER LONG @ 494.00  qty 22.1  stop 489.37
