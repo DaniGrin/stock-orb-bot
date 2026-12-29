@@ -564,3 +564,5 @@
 [2026-12-28 23:09:44] === SPY 15m ORB paper | equity $12,517.74 | activate 2.0R risk 1% ===
 [2026-12-28 23:09:44]   2026-12-28 10:00 ET  ENTER LONG @ 737.34  qty 48.9  stop 734.78
 [2026-12-28 23:09:44]   2026-12-28 15:45 ET  EXIT EOD @ 738.65  PnL +49.63  equity 12567.37  (WR 42/96)
+[2026-12-29 20:35:25] === SPY 15m ORB paper | equity $12,567.37 | activate 2.0R risk 1% ===
+[2026-12-29 20:35:26]   2026-12-29 11:00 ET  ENTER SHORT @ 736.37  qty 107.4  stop 737.54
