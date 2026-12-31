@@ -572,3 +572,5 @@
 [2026-12-30 01:37:10] === DIA 15m ORB paper | equity $10,397.42 | activate 2.0R risk 1% ===
 [2026-12-30 20:00:23] === DIA 15m ORB paper | equity $10,397.42 | activate 2.0R risk 1% ===
 [2026-12-30 20:00:24]   2026-12-30 10:00 ET  ENTER SHORT @ 503.10  qty 128.4  stop 503.91
+[2026-12-31 00:58:06] === DIA 15m ORB paper | equity $10,397.42 | activate 2.0R risk 1% ===
+[2026-12-31 00:58:06]   2026-12-30 15:45 ET  EXIT EOD @ 498.85  PnL +519.71  equity 10917.14  (WR 42/99)
